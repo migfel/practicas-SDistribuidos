@@ -21,13 +21,13 @@ public class EchoServer {
             System.exit(1);
         }
         try {
-            // abro el socket para el servidor ( para que este a la escucha) en el puerto 1007
-            serverSocket = new ServerSocket(1007);
+            // abro el socket para el servidor ( para que este a la escucha) en el puerto 1024
+            serverSocket = new ServerSocket(1024);
         } catch (IOException e) {
-            System.out.println(myURL + ": no puedo escuchar en el puerto: 1007, " +e.toString());
+            System.out.println(myURL + ": no puedo escuchar en el puerto: 1024, " +e.toString());
             System.exit(1);
         }
-        System.out.println(myURL + ": EchoServer esta escuchando en el  puerto: 1007");
+        System.out.println(myURL + ": EchoServer esta escuchando en el  puerto: 1024");
        // Servidor esta ahora a la escucha ( esperando conexiones)
         try {
             boolean listening = true;
